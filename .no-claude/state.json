@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "enabled": true,
+  "options": {
+    "mode": "strict",
+    "crawlerScope": "all",
+    "edgeSnippets": false,
+    "ciGuard": "block",
+    "readmeBadge": true,
+    "forceRelicense": false
+  },
+  "backup": {
+    "LICENSE": {
+      "existed": false,
+      "content": null
+    }
+  },
+  "updatedAt": "2026-12-24T13:55:06.020Z"
+}
